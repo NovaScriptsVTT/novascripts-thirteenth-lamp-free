@@ -1,0 +1,10 @@
+file,scene,left (squares),top (squares),width (squares),height (squares)
+minehead/gate.webp,Greywick Minehead,13,6,5,2
+minehead/service.webp,Greywick Minehead,21,2,2,4
+minehead/storm.webp,Greywick Minehead,0,0,30,22
+sump/cage.webp,The Split-Level Sump,25,10,5,5
+sump/cagebars.webp,The Split-Level Sump,25,10,5,2
+sump/lampHoist.webp,The Split-Level Sump,17,6,4,4
+sump/lampPump.webp,The Split-Level Sump,11,6,4,4
+sump/lower.webp,The Split-Level Sump,14,16,5,2
+sump/water.webp,The Split-Level Sump,2,7,10,12
